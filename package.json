@@ -1,0 +1,10 @@
+{
+  "name": "reycompare-cost-formulas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": "./formulas/index.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
